@@ -1,0 +1,29 @@
+[project]
+name = "team-forecast"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Quavo-davo", email = "340275255+Quavo-davo@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dbt>=2.0.20",
+    "lxml>=6.2.1",
+    "mlflow>=3.19.0",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+]
+
+[project.scripts]
+team-forecast = "team_forecast:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
