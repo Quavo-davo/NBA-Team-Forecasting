@@ -8,3 +8,28 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials/
+*.pem
+service-account*.json
+
+# Data and local databases
+data/
+*.duckdb
+*.duckdb.wal
+
+# dbt / mlflow / prefect local artifacts
+target/
+dbt_packages/
+logs/
+mlruns/
+mlflow.db
+.prefect/
