@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: fct_warriors_games
+    description: One row per Warriors game, with league context and causal rolling features.
+    columns:
+      - name: season
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('stg_league_avg')
+              field: season
+      - name: game_no
+        data_tests:
+          - not_null
+      - name: date
+        data_tests:
+          - not_null
+      - name: home_away
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['home', 'away', 'neutral']
+      - name: result
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['W', 'L']
+      - name: team_points
+        data_tests:
+          - not_null

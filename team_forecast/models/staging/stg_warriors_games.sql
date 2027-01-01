@@ -1,0 +1,1 @@
+SELECT * FROM read_parquet('../data/raw/parquet/warriors_games_*.parquet')

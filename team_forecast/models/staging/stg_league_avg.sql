@@ -1,0 +1,1 @@
+SELECT * FROM read_parquet('../data/raw/parquet/league_avg_*.parquet')
